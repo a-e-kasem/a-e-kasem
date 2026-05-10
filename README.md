@@ -81,12 +81,7 @@
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=a-e-kasem&theme=tokyonight&column=4&margin-w=15&no-bg=true" alt="GitHub Trophies" />
 </p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=a-e-kasem&repo=Ana-El-Th3ban&theme=tokyonight" alt="Featured Project" />
-</p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/a-e-kasem/a-e-kasem/output/github-contribution-grid-snake.svg" alt="Snake Animation" />
-</p>
+
 ---
 
 ### Professional Resume
