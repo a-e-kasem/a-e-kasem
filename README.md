@@ -14,6 +14,7 @@
     <a href="https://codeforces.com/profile/a_e_kasem"><img src="https://img.shields.io/badge/Codeforces-1F6FEB?style=flat-square&amp;logo=codeforces&amp;logoColor=white" alt="Codeforces" /></a>
     <a href="mailto:aboelkasem8088@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
     <a href="https://github.com/a-e-kasem/a-e-kasem/blob/main/Aboelkasem_Elsayed_DevOps_Resume.pdf"><img src="https://img.shields.io/badge/Resume-475569?style=flat-square&amp;logo=readthedocs&amp;logoColor=white" alt="Resume" /></a>
+    <a href="https://github.com/a-e-kasem/a-e-kasem/blob/main/Aboelkasem_Elsayed_Flutter_Resume.pdf"><img src="https://img.shields.io/badge/Resume-475569?style=flat-square&amp;logo=readthedocs&amp;logoColor=white" alt="Resume" /></a>
   </p>
 </div>
 
